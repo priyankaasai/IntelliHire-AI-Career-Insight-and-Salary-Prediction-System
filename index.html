@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resume Evaluator — Salary Estimator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <nav class="topbar">
+      <div class="brand">AI Resume Evaluator</div>
+      <div class="nav-right">PRIYANKAA</div>
+    </nav>
+
+    <main class="main-grid">
+      <section class="panel upload-panel">
+        <h2>Upload Resume (PDF)</h2>
+        <form id="uploadForm">
+          <label class="field">
+            Years of experience (optional)
+            <input type="number" id="expInput" name="experience" min="0" step="0.5" placeholder="e.g. 3.5" />
+          </label>
+
+          <label class="field file-field">
+            Select resume (PDF)
+            <input type="file" id="resumeFile" accept="application/pdf" />
+          </label>
+
+          <button type="submit" class="primary">Extract & Analyze</button>
+        </form>
+        <div id="uploadMessage" class="muted"></div>
+      </section>
+
+      <section class="panel result-panel">
+        <h2>Analysis</h2>
+        <div id="skillsArea" class="box">
+          <h3>Detected Skills</h3>
+          <div id="skillsList">No analysis yet.</div>
+        </div>
+
+        <div id="salaryCard" class="box">
+          <h3>Predicted Salary</h3>
+          <div id="salaryValue">—</div>
+          <div id="skillCount" class="muted small">Skill match: —</div>
+        </div>
+
+        <div id="recommendBox" class="box">
+          <h3>Suggested Upskilling</h3>
+          <ul id="recommendList"></ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div><p>AI Salary Predictor © 2025 | Powered by Machine Learning</p>
+
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
